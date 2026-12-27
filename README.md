@@ -2,7 +2,7 @@
 
 A street sweeper you can buy, drive and clean the town with.
 
-![Street sweeper](images/1_front.png)
+![Tipping out the trash at the gas station](images/game_2_tipping.jpg)
 
 ## What it does
 - **For sale at the car dealer** for $50,000. It is the most expensive vehicle in the shop, because it earns its money back.
@@ -10,13 +10,19 @@ A street sweeper you can buy, drive and clean the town with.
 - **Tips out in trash bags** when you raise the hopper, ready to pick up.
 - Turning brooms, a water mist, flashing lights, and a hopper on hydraulic cylinders that really slide.
 
-| Tipping the hopper | Ladder side |
+## In the game
+| | |
 |---|---|
-| ![Tipping](images/2_tipping.png) | ![Ladder side](images/3_ladder_side.png) |
-| **Under the hopper** | **Tool lockers and fuel cap** |
-| ![Under the hopper](images/4_under_the_hopper.png) | ![Lockers](images/5_tool_lockers.png) |
+| ![Sweeping with the lights and water on](images/game_1_flashing_lights.jpg) | ![In town](images/game_3_in_town.jpg) |
+| ![Passing the car dealer](images/game_4_at_the_dealer.jpg) | ![For sale at the car dealer](images/game_5_price_list.jpg) |
 
-*The pictures are renders of the model, not screenshots from the game.*
+## The model
+| | |
+|---|---|
+| ![Front](images/1_front.png) | ![Ladder side](images/3_ladder_side.png) |
+| ![Under the hopper](images/4_under_the_hopper.png) | ![Tool lockers and fuel cap](images/5_tool_lockers.png) |
+
+*The pictures with a plain background are renders of the model, the others are screenshots from the game.*
 
 ## Keys
 | Key | What it does |
@@ -44,3 +50,5 @@ The sweeper is saved as one of the game's own vans. If you remove the mod, you k
 - **Not tested:** Steam and multiplayer.
 
 This is a fan-made mod. It is not made or supported by TVGS.
+
+The idea, design choices and in-game testing are by DrIamlegion. The code, the 3D model and this text were made with an AI assistant (Claude).
